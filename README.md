@@ -20,7 +20,7 @@ Calc Engine is a calculator application developed to perform mathematical calcul
 - 🎨 User-friendly interface
 
 
-🛠️ ##Technologies Used
+🛠️ Technologies Used
 
 Technology| Purpose
 🌐 HTML5| Application structure
