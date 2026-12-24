@@ -6,11 +6,11 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 </p>---
 
-##📌 About The Project
+📌 About The Project
 
 Calc Engine is a calculator application developed to perform mathematical calculations through a simple and interactive user interface.
 
-##✨ Features
+✨ Features
 
 - ➕ Addition
 - ➖ Subtraction
@@ -19,14 +19,15 @@ Calc Engine is a calculator application developed to perform mathematical calcul
 - 🔄 Clear and reset functionality
 - 🎨 User-friendly interface
 
-##🛠️ Technologies Used
+
+🛠️ ##Technologies Used
 
 Technology| Purpose
 🌐 HTML5| Application structure
 🎨 CSS3| Interface styling
 ⚡ JavaScript| Calculation logic
 
-##🚀 Getting Started
+🚀 Getting Started
 
 1. Clone the repository
 
@@ -40,7 +41,7 @@ cd calc-engine
 
 Open "index.html" in your browser.
 
-##📚 Learning Outcomes
+📚 Learning Outcomes
 
 - JavaScript functions
 - DOM manipulation
@@ -48,7 +49,7 @@ Open "index.html" in your browser.
 - Mathematical operations
 - Interactive UI development
 
-##👨‍💻 Author
+👨‍💻 Author
 
 <h3 align="center">Ekram Yasin</h3><p align="center">
   <a href="https://github.com/ekramyasin12">
